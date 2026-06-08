@@ -1,0 +1,60 @@
+﻿@model IEnumerable<E_commercewebsiteproject.Models.Product>
+
+@{
+    ViewBag.Title = "Index";
+}
+<div class="header">
+
+
+    <!-- Logo -->
+    <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" class="logo"  />
+
+
+       @using (Html.BeginForm("Index", "Product", FormMethod.Get,new { @class="search" }))
+       {
+            <input type="text"
+                   name="search"
+                   placeholder="Search Product"
+                   class="search-box" />
+
+            <input type="submit"
+                   value="Search"
+                   class="search-btn" />
+        }
+    </div>
+
+<br />
+<br />
+
+
+<hr />
+
+<div class="product-container">
+
+    @foreach (var item in Model)
+    {
+        <div class="product-card">
+
+            <img src="@item.ImageUrl"
+                 class="product-image" />
+
+            <h3>@item.ProductName</h3>
+
+            <h4>₹ @item.Price</h4>
+
+            <br />
+
+            @Html.ActionLink(
+                "Add To Cart",
+                "AddToCart",
+                "Product",
+                new { id = item.ProductId },
+                new
+                {
+                    @class = "add-cart-btn"
+                })
+
+        </div>
+    }
+
+</div>

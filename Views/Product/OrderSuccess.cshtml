@@ -1,0 +1,42 @@
+﻿@model E_commercewebsiteproject.Models.Product
+@{
+    ViewBag.Title = "OrderSuccess";
+}
+
+
+
+<h2 class="success-msg">
+    Order Placed Successfully!
+</h2>
+
+<p>
+    Payment Method:
+    <b>@ViewBag.PaymentMethod</b>
+</p>
+
+<p>
+    Thank you for shopping with us.
+</p>
+
+<br />
+
+@Html.ActionLink(
+    "Continue Shopping",
+    "Index",
+    "Product",
+    null,
+    new
+    { @class = "payment-btn" })
+
+<br />
+<br />
+
+@Html.ActionLink(
+    "Logout",
+    "Logout",
+    "Account",
+    null,
+    new
+    {
+        @class = "payment-btn"
+    })

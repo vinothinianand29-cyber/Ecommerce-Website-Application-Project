@@ -1,0 +1,52 @@
+﻿@model E_commercewebsiteproject.Models.Product
+@{
+    ViewBag.Title = "Create";
+}
+
+<h2>Add Product</h2>
+@using (Html.BeginForm())
+{
+    <table>
+
+        <tr>
+            <td>Product Id</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.ProductId)
+            </td>
+        </tr>
+
+        <tr>
+            <td>Product Name</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.ProductName)
+            </td>
+        </tr>
+
+        <tr>
+            <td>Price</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.Price)
+            </td>
+        </tr>
+        <tr>
+            <td>Image URL</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.ImageUrl)
+            </td>
+        </tr>
+
+        <tr>
+            <td></td>
+
+            <td>
+                <input type="submit"
+                       value="Save Product" />
+            </td>
+        </tr>
+
+    </table>
+}

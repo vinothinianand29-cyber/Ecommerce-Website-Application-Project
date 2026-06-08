@@ -1,0 +1,184 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #232f3e;
+    padding: 15px;
+    width:100%;
+}
+
+.logo {
+    width: 180px;
+    height: 60px;
+}
+
+.search-box {
+    flex: 1;
+    height: 45px;
+    max-width: none;
+    width: auto;
+}
+.search {
+    flex: 1;
+    display: flex;
+    margin-left: 20px;
+}
+.searchImgage{
+    flex:0 0 200px;
+}
+
+.search-btn {
+    height: 45px;
+    width: 100px;
+}
+
+
+/* Navigation */
+
+.cart-link {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+.logout-link {
+    color: white;
+    text-decoration: none;
+}
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.product-card {
+    width: 250px;
+    border: 1px solid gray;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.product-image {
+    width: 200px;
+    height: 200px;
+}
+.add-cart-btn {
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+/* Cart Page */
+
+.cart-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+    .cart-table th,
+    .cart-table td {
+        border: 1px solid black;
+        padding: 10px;
+        text-align: center;
+    }
+
+.cart-image {
+    width: 100px;
+    height: 100px;
+}
+/* Quantity Dropdown */
+
+.qty-box {
+    width: 70px;
+    height: 35px;
+    font-size: 16px;
+    text-align: center;
+}
+
+
+/* Payment Page */
+
+.payment-btn {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Order Success */
+
+.success-msg {
+    color: green;
+}
+
+
+/* Login & Register Page */
+
+.account-container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 0px 10px lightgray;
+}
+
+.account-logo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+}
+
+.form-control-custom {
+    width: 100%;
+    height: 40px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.btn-custom {
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.page-bg {
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    padding-top: 30px;
+}
+/* Address Section */
+
+.address-container {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px lightgray;
+    background-color: white;
+}
+
+.address-box {
+    width: 100%;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 15px;
+}
+
+.address-area {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    font-size: 15px;
+}

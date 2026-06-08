@@ -1,0 +1,74 @@
+﻿@model E_commercewebsiteproject.Models.User
+
+@{
+    ViewBag.Title = "Login";
+}
+
+<div class="page-bg">
+
+    <div class="account-container">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBFNc5TzSEqnmcPGsXg13507uO5VX4OGXUqw&s"
+             class="account-logo" />
+
+        <h2>Login Page</h2>
+
+        <h3 class="message-text">
+            @ViewBag.Message
+        </h3>
+
+        @using (Html.BeginForm())
+        {
+            <table class="login-table">
+
+                <tr>
+                    <td>Email</td>
+
+                    <td>
+                        @Html.TextBoxFor(x => x.Email,
+                        new
+                        {
+                            @class = "form-control-custom"
+                        })
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Password</td>
+
+                    <td>
+                        @Html.PasswordFor(x => x.Password,
+                        new
+                        {
+                            @class = "form-control-custom"
+                        })
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></td>
+
+                    <td>
+                        <input type="submit"
+                               value="Login"
+                               class="btn-custom" />
+                    </td>
+                </tr>
+
+            </table>
+        }
+
+        <br />
+
+        @Html.ActionLink(
+            "New User? Register",
+            "Register",
+            null,
+            new
+            {
+                @class = "register-link"
+            })
+
+    </div>
+
+</div>

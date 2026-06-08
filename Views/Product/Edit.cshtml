@@ -1,0 +1,50 @@
+﻿@model E_commercewebsiteproject.Models.Product
+@{
+    ViewBag.Title = "Edit";
+}
+
+<h2>Edit Product</h2>
+
+@using (Html.BeginForm())
+{
+    <table>
+
+        <tr>
+            <td>Product Id</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.ProductId, new { @readonly = "readonly" })
+            </td>
+
+        </tr>
+
+        <tr>
+            <td>Product Name</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.ProductName)
+            </td>
+        </tr>
+
+        <tr>
+            <td>Price</td>
+
+            <td>
+                @Html.TextBoxFor(x => x.Price)
+            </td>
+        </tr>
+
+        <tr>
+            <td></td>
+
+            <td>
+                <input type="submit"
+                       value="Update Product" />
+            </td>
+        </tr>
+
+
+
+    </table>
+}   
+

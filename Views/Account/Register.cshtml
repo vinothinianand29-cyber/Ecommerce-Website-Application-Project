@@ -1,0 +1,82 @@
+﻿@model E_commercewebsiteproject.Models.User
+
+@{
+    ViewBag.Title = "Register";
+}
+
+<div class="page-bg">
+
+    <div class="account-container">
+
+        <img src="data:image/jpeg;base64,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"
+             class="account-logo" />
+
+        <h2>Register Page</h2>
+
+        @using (Html.BeginForm())
+        {
+            <table class="login-table">
+
+                <tr>
+                    <td>Name</td>
+
+                    <td>
+                        @Html.TextBoxFor(x => x.Name,
+                        new
+                        {
+                            @class = "form-control-custom"
+                        })
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Email</td>
+
+                    <td>
+                        @Html.TextBoxFor(x => x.Email,
+                        new
+                        {
+                            @class = "form-control-custom"
+                        })
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Password</td>
+
+                    <td>
+                        @Html.PasswordFor(x => x.Password,
+                        new
+                        {
+                            @class = "form-control-custom"
+                        })
+                    </td>
+                </tr>
+
+                <tr>
+                    <td></td>
+
+                    <td>
+                        <input type="submit"
+                               value="Register"
+                               class="btn-custom" />
+                    </td>
+                </tr>
+
+            </table>
+        }
+
+        <br />
+
+        @Html.ActionLink(
+            "Already have account? Login",
+            "Login",
+            null,
+            new
+            {
+                @class = "register-link"
+            })
+
+    </div>
+
+</div>
